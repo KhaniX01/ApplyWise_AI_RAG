@@ -1,0 +1,7 @@
+streamlit>=1.40,<1.50
+groq>=0.11
+pypdf>=4.0
+fastembed>=0.4
+numpy
+pandas
+plotly>=5.24
